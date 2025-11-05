@@ -15,6 +15,7 @@ import Clubs from './pages/Clubs';
 import ClubDetail from './pages/ClubDetail';
 import Events from './pages/Events';
 import EventDetail from './pages/EventDetail';
+import MyRegistrations from './pages/MyRegistrations';
 import Announcements from './pages/Announcements';
 import Profile from './pages/Profile';
 
@@ -85,6 +86,18 @@ function App() {
                   <>
                     <Navbar />
                     <EventDetail />
+                  </>
+                </ProtectedRoute>
+              }
+            />
+            
+            <Route
+              path="/events/my-registrations"
+              element={
+                <ProtectedRoute>
+                  <>
+                    <Navbar />
+                    <MyRegistrations />
                   </>
                 </ProtectedRoute>
               }
